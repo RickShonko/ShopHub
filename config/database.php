@@ -3,7 +3,7 @@
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
 define('DB_PASS', ''); // Default XAMPP password is empty
-define('DB_NAME', 'ecommerce_db');
+define('DB_NAME', 'commerce_db');
 
 // Create database connection
 function getDBConnection() {
